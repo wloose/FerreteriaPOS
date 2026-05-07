@@ -1,0 +1,7 @@
+{
+  "version": "1.4.2",
+  "description": "Mejoras en ventas y precios",
+  "package_url": "https://github.com/wloose/FerreteriaPOS/releases/download/v1.4.2/ferreteria_update_1.4.2.zip",
+  "sha256": "988d083771a407ec4d8466ae55d0645279aac3679ee2e05073e63339a8536454",
+  "restart_required": true
+}
